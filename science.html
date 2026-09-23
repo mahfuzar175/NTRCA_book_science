@@ -1141,7 +1141,9 @@
         padding: 0;
         box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
         z-index: 2;
-        transition: transform 0.15s, background 0.15s;
+        transition:
+          transform 0.15s,
+          background 0.15s;
       }
       .oi-remove-btn:hover {
         background: #b91c1c;
@@ -1575,7 +1577,7 @@
       >
         <div
           class="w-full rounded-lg overflow-hidden"
-          style="aspect-ratio: 4/3"
+          style="aspect-ratio: 4/4"
           id="heroImgWrap"
         >
           <img
@@ -1587,23 +1589,62 @@
       </div>
       <p class="mt-2 text-gray-600" data-text="tagline"></p>
 
-      <a
-        href="#order-form"
-        class="pulse-cta mt-6 inline-flex items-center gap-2 text-white font-semibold px-8 py-3 rounded-md"
-        style="background: linear-gradient(135deg, #059669, #047857)"
-      >
-        <svg
-          fill="white"
-          width="20px"
-          height="20px"
-          viewBox="0 0 24 24"
-          xmlns="http://www.w3.org/2000/svg"
+      <div class="mt-4 mx-auto w-full" style="max-width: 420px">
+        <a
+          href="#order-form"
+          class="pulse-cta flex items-center justify-center gap-2 text-white font-semibold px-8 py-3 rounded-md w-full"
+          style="background: linear-gradient(135deg, #059669, #047857)"
+          ><svg
+            class="cart-icon"
+            fill="white"
+            width="20px"
+            height="20px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            /></svg
+          >এখনই অর্ডার করুন</a
         >
-          <path
-            d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
-          /></svg
-        >এখনই অর্ডার করুন
-      </a>
+      </div>
+
+      <!-- ============ CALL + WHATSAPP ============ -->
+      <div class="flex flex-col items-center gap-3 mt-4 mb-2">
+        <div class="flex gap-3 w-full" style="max-width: 420px">
+          <a
+            data-phone-href="tel"
+            class="font-bold px-4 py-3 rounded-md flex items-center justify-center gap-2 flex-1"
+            style="
+              background: var(--gold-bg);
+              color: var(--gold);
+              border: 1.5px solid #fde68a;
+            "
+          >
+            📞 ফোন করুন
+          </a>
+          <a
+            data-whatsapp-href="wa"
+            target="_blank"
+            rel="noopener"
+            class="bg-green-500 hover:bg-green-600 text-white font-bold px-4 py-3 rounded-md flex items-center justify-center gap-2 flex-1"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.005c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.36-2.94-7-2.94zm0 18.13h-.005a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.83 2.42a8.17 8.17 0 0 1 2.41 5.82c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.01-1.24-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.17 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28z"
+                fill="currentColor"
+              />
+            </svg>
+            হোয়াটসঅ্যাপ
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- ============ VIDEO / DEMO SECTION — set CONFIG.demoVideoId to your YouTube video ============ -->
@@ -1688,7 +1729,7 @@
     >
       <div class="max-w-5xl mx-auto px-5">
         <div class="sec-title-wrap">
-          <div class="sec-label">✅ কেন এই বই সেট</div>
+          <!-- <div class="sec-label">✅ কেন এই বই সেট</div> -->
           <h2 class="sec-h2">
             MCQ হোক বা লিখিত <span>প্রস্তুতি রাখুন নিশ্চিত</span>
           </h2>
@@ -1699,21 +1740,51 @@
           class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4"
           id="features-grid"
         ></div>
-
-        <div class="text-center mt-10">
-          <a
-            href="#order-form"
-            class="pulse-cta inline-flex items-center gap-2 text-white font-semibold px-8 py-3 rounded-md"
-            style="background: linear-gradient(135deg, #059669, #047857)"
-          >
-            📚 বই সেট অর্ডার করুন
-          </a>
-        </div>
       </div>
     </section>
 
     <!-- ============ CALL + WHATSAPP ============ -->
     <div class="flex flex-col items-center gap-3 py-8 px-5">
+      <!-- <div class="text-center">
+        <a
+          href="#order-form"
+          class="pulse-cta inline-flex items-center gap-2 text-white font-semibold px-8 py-3 rounded-md"
+          style="background: linear-gradient(135deg, #059669, #047857)"
+        >
+          <svg
+            class="cart-icon"
+            fill="white"
+            width="20px"
+            height="20px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            />
+          </svg>
+          বই সেট অর্ডার করুন
+        </a>
+      </div> -->
+      <div class="mt-2 mx-auto w-full" style="max-width: 420px">
+        <a
+          href="#order-form"
+          class="pulse-cta flex items-center justify-center gap-2 text-white font-semibold px-8 py-3 rounded-md w-full"
+          style="background: linear-gradient(135deg, #059669, #047857)"
+          ><svg
+            class="cart-icon"
+            fill="white"
+            width="20px"
+            height="20px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            /></svg
+          >এখনই অর্ডার করুন</a
+        >
+      </div>
       <div class="flex gap-3 w-full" style="max-width: 420px">
         <a
           data-phone-href="tel"
@@ -1875,7 +1946,19 @@
               >
             </p>
             <button class="co-btn" id="pb" onclick="placeOrder()">
-              📚 অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
+              <svg
+                class="cart-icon"
+                fill="white"
+                width="20px"
+                height="20px"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+                />
+              </svg>
+              অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
             </button>
           </div>
         </div>
@@ -1893,7 +1976,11 @@
               rel="noopener"
               class="text-white text-2xl font-extrabold"
             >
-              <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/hjpORlcNFo3PgxYlIxXSa5DagZc4sI0fDdgHEhXB.webp" alt="" class="h-9 w-auto mb-3" />
+              <img
+                src="https://storage.biddabari.online/biddabari-bucket/uploads/all/hjpORlcNFo3PgxYlIxXSa5DagZc4sI0fDdgHEhXB.webp"
+                alt=""
+                class="h-9 w-auto mb-3"
+              />
             </a>
             <p class="text-gray-500 leading-relaxed mt-3">
               বিশ্বাস, মানসম্মত বই ও দ্রুত ডেলিভারির মাধ্যমে সারাদেশের পাঠক ও
@@ -1903,7 +1990,9 @@
           </div>
           <div>
             <h5 class="text-white text-lg font-extrabold mb-3">যোগাযোগ</h5>
-            <p class="mb-1">📞 <a href="tel:+8809644433302">+8809644433302 </a></p>
+            <p class="mb-1">
+              📞 <a href="tel:+8809644433302">+8809644433302 </a>
+            </p>
             <p class="mb-1">
               🌐
               <a href="https://www.boibari.com" target="_blank" rel="noopener"
@@ -1918,7 +2007,7 @@
               <a href="#items" class="hover:text-[#34d399]">বই সেট</a>
             </p>
             <p class="mb-1">
-              <a href="#features" class="hover:text-[#34d399]">কেন এই সেট</a>
+              <a href="#features" class="hover:text-[#34d399]">বৈশিষ্ট্য</a>
             </p>
             <p class="mb-1">
               <a href="#order-form" class="hover:text-[#34d399]">অর্ডার করুন</a>
@@ -1953,7 +2042,19 @@
           style="background: linear-gradient(135deg, #059669, #047857)"
           id="stickyOrderBtn"
         >
-          📚 অর্ডার করুন
+          <svg
+            class="cart-icon"
+            fill="white"
+            width="20px"
+            height="20px"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
+            />
+          </svg>
+          অর্ডার করুন
         </a>
       </div>
     </div>
@@ -2118,7 +2219,7 @@
         featuresIntro:
           "পরীক্ষার ধরন যাই হোক না কেন, সৃজনশীল প্রশ্নে দক্ষতা অর্জন করাই সবচেয়ে নিরাপদ প্রস্তুতি — এই বই সেট সেই লক্ষ্যেই সাজানো।",
         images: {
-          hero: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/science.webp", // TODO: paste the book-set hero/cover image URL
+          hero: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/science_main.webp", // TODO: paste the book-set hero/cover image URL
         },
       };
 
