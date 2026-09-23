@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="bn">
   <head>
@@ -1118,6 +1117,36 @@
         align-items: center;
         gap: 10px;
       }
+      .oi-thumb-wrap {
+        position: relative;
+        flex-shrink: 0;
+      }
+      .oi-remove-btn {
+        position: absolute;
+        top: -7px;
+        left: -7px;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #dc2626;
+        color: #fff;
+        border: 2px solid #fff;
+        font-size: 10px;
+        font-weight: 800;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        padding: 0;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+        z-index: 2;
+        transition: transform 0.15s, background 0.15s;
+      }
+      .oi-remove-btn:hover {
+        background: #b91c1c;
+        transform: scale(1.12);
+      }
       .oi-img {
         width: 42px;
         height: 42px;
@@ -1507,7 +1536,9 @@
     <!-- ============ TOP URGENCY BAR — headline text editable via CONFIG.urgencyText ============ -->
     <div class="urgency-bar" id="urgencyBar">
       <div class="urgency-inner">
-        <span class="urgency-msg" id="urgencyMsg">📚 স্টক সীমিত, আজই সেট সংগ্রহ করুন</span>
+        <span class="urgency-msg" id="urgencyMsg"
+          >📚 স্টক সীমিত, আজই সেট সংগ্রহ করুন</span
+        >
         <span class="urgency-timer"
           >⏱ <span id="ubh">00</span>:<span id="ubm">00</span>:<span id="ubs"
             >00</span
@@ -1532,7 +1563,11 @@
         style="word-break: keep-all; overflow-wrap: break-word"
         data-text="heroHeadline"
       ></h1>
-      <p class="mt-2 text-gray-700 font-medium" style="font-size: 1.05rem" data-text="heroSub"></p>
+      <p
+        class="mt-2 text-gray-700 font-medium"
+        style="font-size: 1.05rem"
+        data-text="heroSub"
+      ></p>
 
       <div
         class="mt-8 border-4 rounded-xl max-w-md mx-auto p-4"
@@ -1557,7 +1592,13 @@
         class="pulse-cta mt-6 inline-flex items-center gap-2 text-white font-semibold px-8 py-3 rounded-md"
         style="background: linear-gradient(135deg, #059669, #047857)"
       >
-        <svg fill="white" width="20px" height="20px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <svg
+          fill="white"
+          width="20px"
+          height="20px"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
           <path
             d="M8.5,19A1.5,1.5,0,1,0,10,20.5,1.5,1.5,0,0,0,8.5,19ZM19,16H7a1,1,0,0,1,0-2h8.49121A3.0132,3.0132,0,0,0,18.376,11.82422L19.96143,6.2749A1.00009,1.00009,0,0,0,19,5H6.73907A3.00666,3.00666,0,0,0,3.92139,3H3A1,1,0,0,0,3,5h.92139a1.00459,1.00459,0,0,1,.96142.7251l.15552.54474.00024.00506L6.6792,12.01709A3.00006,3.00006,0,0,0,7,18H19a1,1,0,0,0,0-2ZM17.67432,7l-1.2212,4.27441A1.00458,1.00458,0,0,1,15.49121,12H8.75439l-.25494-.89221L7.32642,7ZM16.5,19A1.5,1.5,0,1,0,18,20.5,1.5,1.5,0,0,0,16.5,19Z"
           /></svg
@@ -1572,7 +1613,11 @@
         class="w-full aspect-video rounded-lg relative overflow-hidden bg-gray-200 cursor-pointer"
         onclick="playDemoVideo()"
       >
-        <img data-img="videoThumbnail" alt="" class="w-full h-full object-cover" />
+        <img
+          data-img="videoThumbnail"
+          alt=""
+          class="w-full h-full object-cover"
+        />
         <div class="absolute inset-0 flex items-center justify-center">
           <div
             class="w-16 h-16 rounded-full flex items-center justify-center"
@@ -1589,7 +1634,10 @@
     <!-- ============ INTRO / DESCRIPTION ============ -->
     <section class="py-12" style="background: var(--g-50)">
       <div class="max-w-3xl mx-auto px-5 text-center">
-        <h2 class="text-xl md:text-2xl font-bold mb-4" style="color: var(--g-800)">
+        <h2
+          class="text-xl md:text-2xl font-bold mb-4"
+          style="color: var(--g-800)"
+        >
           বিজ্ঞান বিভাগের জন্য সম্পূর্ণ NTRCA প্রস্তুতি, একসাথে ৮টি বইয়ে
         </h2>
         <p class="text-gray-700 leading-relaxed" data-text="description"></p>
@@ -1601,12 +1649,23 @@
       <div class="max-w-6xl mx-auto px-5">
         <div class="sec-title-wrap">
           <div class="sec-label">📖 বই সেট</div>
-          <h2 class="sec-h2">বিজ্ঞান বিভাগের <span>৮টি বিষয়ভিত্তিক বই</span></h2>
+          <h2 class="sec-h2">
+            বিজ্ঞান বিভাগের <span>৮টি বিষয়ভিত্তিক বই</span>
+          </h2>
           <p class="sec-desc">
-            প্রয়োজন অনুযায়ী একটি, একাধিক বা সম্পূর্ণ সেট বেছে নিন প্রতিটি বই আলাদাভাবেও অর্ডার করা যাবে
+            প্রয়োজন অনুযায়ী একটি, একাধিক বা সম্পূর্ণ সেট বেছে নিন প্রতিটি বই
+            আলাদাভাবেও অর্ডার করা যাবে
           </p>
         </div>
-        <div class="row g-3 g-md-4" id="products-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px"></div>
+        <div
+          class="row g-3 g-md-4"
+          id="products-grid"
+          style="
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+          "
+        ></div>
       </div>
       <style>
         @media (min-width: 640px) {
@@ -1623,15 +1682,23 @@
     </section>
 
     <!-- ============ FEATURES / WHY THIS SET — own layout, grounded in the NTRCA content ============ -->
-    <section id="features" class="features-section scroll-mt-24 sm:scroll-mt-16">
+    <section
+      id="features"
+      class="features-section scroll-mt-24 sm:scroll-mt-16"
+    >
       <div class="max-w-5xl mx-auto px-5">
         <div class="sec-title-wrap">
           <div class="sec-label">✅ কেন এই বই সেট</div>
-          <h2 class="sec-h2">MCQ হোক বা লিখিত <span>প্রস্তুতি রাখুন নিশ্চিত</span></h2>
+          <h2 class="sec-h2">
+            MCQ হোক বা লিখিত <span>প্রস্তুতি রাখুন নিশ্চিত</span>
+          </h2>
           <p class="sec-desc" data-text="featuresIntro"></p>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4" id="features-grid"></div>
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4"
+          id="features-grid"
+        ></div>
 
         <div class="text-center mt-10">
           <a
@@ -1651,7 +1718,11 @@
         <a
           data-phone-href="tel"
           class="font-bold px-4 py-3 rounded-md flex items-center justify-center gap-2 flex-1"
-          style="background: var(--gold-bg); color: var(--gold); border: 1.5px solid #fde68a"
+          style="
+            background: var(--gold-bg);
+            color: var(--gold);
+            border: 1.5px solid #fde68a;
+          "
         >
           📞 ফোন করুন
         </a>
@@ -1661,7 +1732,13 @@
           rel="noopener"
           class="bg-green-500 hover:bg-green-600 text-white font-bold px-4 py-3 rounded-md flex items-center justify-center gap-2 flex-1"
         >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
             <path
               d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.005c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7-1.87-1.87-4.36-2.94-7-2.94zm0 18.13h-.005a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.83 2.42a8.17 8.17 0 0 1 2.41 5.82c0 4.54-3.7 8.22-8.24 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.01-1.24-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.41 1.02 2.58c.12.17 1.75 2.67 4.25 3.74.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28z"
               fill="currentColor"
@@ -1675,8 +1752,10 @@
     <!-- ============ "🛒 Your Products" + CHECKOUT — pattern from Double Layer Mug ============ -->
     <div id="Checkout">
       <div class="co-wrap" id="order-form">
-        <h2 class="co-heading">🛒 Your Products</h2>
-        <p class="co-sub">যে বই(গুলো) নিতে চান সিলেক্ট করুন, তারপর নিচে ফর্ম পূরণ করুন</p>
+        <h2 class="co-heading">🛒 আপনার বই সমূহ</h2>
+        <p class="co-sub">
+          যে বই গুলো নিতে চান সিলেক্ট করুন, তারপর নিচে ফর্ম পূরণ করুন
+        </p>
 
         <div class="co-cart-grid" id="co-cart-grid"></div>
 
@@ -1685,12 +1764,23 @@
             <div class="ship-section">
               <div class="ship-h">🚚 ডেলিভারি এলাকা বেছে নিন</div>
               <label class="ship-lbl active" id="sl-i">
-                <input type="radio" name="ship" value="in" checked onchange="setShip(60, 'in')" />
+                <input
+                  type="radio"
+                  name="ship"
+                  value="in"
+                  checked
+                  onchange="setShip(60, 'in')"
+                />
                 <div class="ship-icon">🏙️</div>
                 <div class="ship-info"><strong>ঢাকার ভিতরে</strong></div>
               </label>
               <label class="ship-lbl" id="sl-o">
-                <input type="radio" name="ship" value="out" onchange="setShip(110, 'out')" />
+                <input
+                  type="radio"
+                  name="ship"
+                  value="out"
+                  onchange="setShip(110, 'out')"
+                />
                 <div class="ship-icon">🗺️</div>
                 <div class="ship-info"><strong>ঢাকার বাহিরে</strong></div>
               </label>
@@ -1698,7 +1788,13 @@
 
             <div class="cf">
               <label>আপনার নাম লিখুন <span class="r">*</span></label>
-              <input type="text" id="fn" placeholder="Enter your full name" autocomplete="given-name" required />
+              <input
+                type="text"
+                id="fn"
+                placeholder="Enter your full name"
+                autocomplete="given-name"
+                required
+              />
               <div class="emsg" id="fe">আপনার সম্পূর্ণ নাম টি প্রয়োজন।</div>
             </div>
             <div class="cf">
@@ -1711,16 +1807,28 @@
                 pattern="^01[3-9]\d{8}$"
                 title="আপনার ১১ সংখ্যার সঠিক ফোন নাম্বারটি প্রয়োজন।"
               />
-              <div class="emsg" id="pe">আপনার সঠিক ১১ সংখ্যার ফোন নাম্বারটি প্রয়োজন (01XXXXXXXXX)।</div>
+              <div class="emsg" id="pe">
+                আপনার সঠিক ১১ সংখ্যার ফোন নাম্বারটি প্রয়োজন (01XXXXXXXXX)।
+              </div>
             </div>
             <div class="cf">
-              <label>আপনার সম্পূর্ণ ঠিকানাটি লিখুন <span class="r">*</span></label>
-              <textarea id="ad" placeholder="Enter your full address" autocomplete="street-address" rows="2"></textarea>
+              <label
+                >আপনার সম্পূর্ণ ঠিকানাটি লিখুন <span class="r">*</span></label
+              >
+              <textarea
+                id="ad"
+                placeholder="Enter your full address"
+                autocomplete="street-address"
+                rows="2"
+              ></textarea>
               <div class="emsg" id="ae">আপনার সম্পূর্ণ ঠিকানাটি প্রয়োজন।</div>
             </div>
           </div>
 
-          <div class="co-right" style="width: 100%; max-width: 440px; flex-shrink: 0">
+          <div
+            class="co-right"
+            style="width: 100%; max-width: 440px; flex-shrink: 0"
+          >
             <div class="ord-lbl">📋 অর্ডার সামারি</div>
             <div class="ord-box">
               <table class="otbl">
@@ -1737,7 +1845,9 @@
                     <td>৳<span id="st">0.00</span></td>
                   </tr>
                   <tr>
-                    <td id="dl">Delivery <span class="dl-area">(ঢাকার ভিতরে)</span></td>
+                    <td id="dl">
+                      Delivery <span class="dl-area">(ঢাকার ভিতরে)</span>
+                    </td>
                     <td><span id="dc" class="saf">৳60.00</span></td>
                   </tr>
                   <tr class="ttl-row">
@@ -1749,13 +1859,20 @@
             </div>
             <div class="pay-box">
               <div class="pay-hdr">
-                <input type="radio" checked readonly /><span>💵 Cash on Delivery</span>
+                <input type="radio" checked readonly /><span
+                  >💵 Cash on Delivery</span
+                >
               </div>
               <div class="pay-body">ডেলিভারির সময় টাকা পরিশোধ করুন।</div>
             </div>
             <p class="co-prv">
               আপনার তথ্য শুধুমাত্র অর্ডার প্রসেস করার জন্য ব্যবহার করা হবে।
-              <a href="https://boibari.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+              <a
+                href="https://boibari.com/privacy-policy"
+                target="_blank"
+                rel="noopener"
+                >Privacy Policy</a
+              >
             </p>
             <button class="co-btn" id="pb" onclick="placeOrder()">
               📚 অর্ডার করুন &nbsp;৳<span id="bt">60.00</span>
@@ -1770,29 +1887,53 @@
       <div class="max-w-6xl mx-auto px-5">
         <div class="grid gap-8 md:grid-cols-3">
           <div>
-            <a href="https://www.boibari.com" target="_blank" rel="noopener" class="text-white text-2xl font-extrabold">
-              boibari.com
+            <a
+              href="https://www.boibari.com"
+              target="_blank"
+              rel="noopener"
+              class="text-white text-2xl font-extrabold"
+            >
+              <img src="https://storage.biddabari.online/biddabari-bucket/uploads/all/hjpORlcNFo3PgxYlIxXSa5DagZc4sI0fDdgHEhXB.webp" alt="" class="h-9 w-auto mb-3" />
             </a>
             <p class="text-gray-500 leading-relaxed mt-3">
-              বিশ্বাস, মানসম্মত বই ও দ্রুত ডেলিভারির মাধ্যমে সারাদেশের পাঠক ও পরীক্ষার্থীদের আস্থার প্রতিষ্ঠান। সঠিক দামে মানসম্মত বই ও আন্তরিক সেবা নিশ্চিত করাই আমাদের অঙ্গীকার।
+              বিশ্বাস, মানসম্মত বই ও দ্রুত ডেলিভারির মাধ্যমে সারাদেশের পাঠক ও
+              পরীক্ষার্থীদের আস্থার প্রতিষ্ঠান। সঠিক দামে মানসম্মত বই ও আন্তরিক
+              সেবা নিশ্চিত করাই আমাদের অঙ্গীকার।
             </p>
           </div>
           <div>
             <h5 class="text-white text-lg font-extrabold mb-3">যোগাযোগ</h5>
-            <p class="mb-1">📞 <a href="tel:09644433302">09644433302</a></p>
-            <p class="mb-1">🌐 <a href="https://www.boibari.com" target="_blank" rel="noopener">www.boibari.com</a></p>
+            <p class="mb-1">📞 <a href="tel:+8809644433302">+8809644433302 </a></p>
+            <p class="mb-1">
+              🌐
+              <a href="https://www.boibari.com" target="_blank" rel="noopener"
+                >www.boibari.com</a
+              >
+            </p>
             <p class="mb-1">📍 ঢাকা, বাংলাদেশ</p>
           </div>
           <div>
             <h5 class="text-white text-lg font-extrabold mb-3">দ্রুত লিংক</h5>
-            <p class="mb-1"><a href="#items" class="hover:text-[#34d399]">বই সেট</a></p>
-            <p class="mb-1"><a href="#features" class="hover:text-[#34d399]">কেন এই সেট</a></p>
-            <p class="mb-1"><a href="#order-form" class="hover:text-[#34d399]">অর্ডার করুন</a></p>
+            <p class="mb-1">
+              <a href="#items" class="hover:text-[#34d399]">বই সেট</a>
+            </p>
+            <p class="mb-1">
+              <a href="#features" class="hover:text-[#34d399]">কেন এই সেট</a>
+            </p>
+            <p class="mb-1">
+              <a href="#order-form" class="hover:text-[#34d399]">অর্ডার করুন</a>
+            </p>
           </div>
         </div>
         <div
           class="text-center"
-          style="border-top: 1px solid #2b2b2b; margin-top: 24px; padding-top: 16px; font-size: 0.82rem; color: #8f8f8f"
+          style="
+            border-top: 1px solid #2b2b2b;
+            margin-top: 24px;
+            padding-top: 16px;
+            font-size: 0.82rem;
+            color: #8f8f8f;
+          "
         >
           Copyright © 2026 boibari.com All rights reserved
         </div>
@@ -1818,17 +1959,39 @@
     </div>
 
     <!-- ============ IMAGE ZOOM LIGHTBOX ============ -->
-    <div class="lightbox-overlay" id="lightboxOverlay" onclick="if (event.target === this) closeLightbox();">
+    <div
+      class="lightbox-overlay"
+      id="lightboxOverlay"
+      onclick="if (event.target === this) closeLightbox();"
+    >
       <div class="lightbox-content">
-        <button type="button" class="lightbox-close" aria-label="বন্ধ করুন" onclick="closeLightbox()">✕</button>
+        <button
+          type="button"
+          class="lightbox-close"
+          aria-label="বন্ধ করুন"
+          onclick="closeLightbox()"
+        >
+          ✕
+        </button>
         <img id="lightboxImg" src="" alt="" />
       </div>
     </div>
 
     <!-- ============ BOOK DETAILS MODAL ============ -->
-    <div class="book-detail-overlay" id="bookDetailOverlay" onclick="if (event.target === this) closeBookDetails();">
+    <div
+      class="book-detail-overlay"
+      id="bookDetailOverlay"
+      onclick="if (event.target === this) closeBookDetails();"
+    >
       <div class="book-detail-modal">
-        <button type="button" class="book-detail-close" aria-label="বন্ধ করুন" onclick="closeBookDetails()">✕</button>
+        <button
+          type="button"
+          class="book-detail-close"
+          aria-label="বন্ধ করুন"
+          onclick="closeBookDetails()"
+        >
+          ✕
+        </button>
         <div id="bookDetailContent"></div>
       </div>
     </div>
@@ -1836,11 +1999,24 @@
     <!-- ============ ORDER CONFIRMATION MODAL ============ -->
     <div id="order-confirm-overlay">
       <div class="oc-modal">
-        <button type="button" class="oc-close" onclick="closeOrderConfirmation()" aria-label="Close">✕</button>
+        <button
+          type="button"
+          class="oc-close"
+          onclick="closeOrderConfirmation()"
+          aria-label="Close"
+        >
+          ✕
+        </button>
         <div class="oc-head">
           <div class="oc-check">
             <svg viewBox="0 0 24 24" fill="none">
-              <path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              <path
+                d="M5 13l4 4L19 7"
+                stroke="#fff"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
           </div>
           <h3 class="oc-title">অভিনন্দন</h3>
@@ -1883,7 +2059,10 @@
                 </tr>
                 <tr>
                   <td>Shipping:</td>
-                  <td><span id="oc-shipping"></span> <span class="oc-ship-note" id="oc-shipping-area"></span></td>
+                  <td>
+                    <span id="oc-shipping"></span>
+                    <span class="oc-ship-note" id="oc-shipping-area"></span>
+                  </td>
                 </tr>
                 <tr class="oc-total-row">
                   <td>Total:</td>
@@ -1909,7 +2088,13 @@
         </div>
         <div class="oc-banner">
           <p>আমাদের অন্যান্য বই ও পণ্যগুলো দেখতে ভিজিট করুন</p>
-          <a href="https://boibari.com" target="_blank" rel="noopener" class="oc-shop-btn">🛍️ শপ দেখুন</a>
+          <a
+            href="https://boibari.com"
+            target="_blank"
+            rel="noopener"
+            class="oc-shop-btn"
+            >🛍️ শপ দেখুন</a
+          >
         </div>
       </div>
     </div>
@@ -1921,10 +2106,11 @@
       ══════════════════════════════════════════════════════════ */
       const CONFIG = {
         phone: "09644433302",
-        whatsappPhone: "01894842442",
+        whatsappPhone: "01896060865",
         urgencyText: "📚 স্টক সীমিত, আজই সংগ্রহ করুন",
         heroHeadline: "আপনি কি এবারই প্রথম NTRCA পরীক্ষা দিচ্ছেন?",
-        heroSub: "বিজ্ঞান বিভাগের Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের জন্য সম্পূর্ণ প্রস্তুতি একসাথে ৮টি বই নিয়ে",
+        heroSub:
+          "বিজ্ঞান বিভাগের Subjective (সৃজনশীল ও রচনামূলক) প্রশ্নের জন্য সম্পূর্ণ প্রস্তুতি একসাথে ৮টি বই নিয়ে",
         tagline: "৮-ইন-১ বিজ্ঞান বিভাগ বই সেট",
         demoVideoId: "LdwKXIpEUdY",
         description:
@@ -1936,7 +2122,7 @@
         },
       };
 
-      /* ══ 9 BOOKS — single source of truth. Both the product grid section and the
+      /* ══ 8 BOOKS — single source of truth. Both the product grid section and the
          checkout "🛒 Your Products" section render from this same PRODUCTS array
          via .map() — edit a book once here and it updates in both places.
          Order: গণিত → পদার্থবিজ্ঞান → রসায়ন → জীববিজ্ঞান → উদ্ভিদবিদ্যা → কৃষিবিজ্ঞান →
@@ -1947,8 +2133,8 @@
       const PRODUCTS = [
         {
           id: 1,
-          sku: "BK101",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (গণিত) - স্কুল পর্যায়",
+          sku: "BB15",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (গণিত)",
           tag: "স্কুল পর্যায়",
           price: 430,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/math.webp",
@@ -1962,17 +2148,25 @@
         },
         {
           id: 2,
-          sku: "BK102",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (পদার্থবিজ্ঞান) – কলেজ পর্যায়",
+          sku: "BB25",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (পদার্থবিজ্ঞান)",
           tag: "কলেজ পর্যায়",
           price: 490,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/physics.webp",
-          desc: "NTRCA কলেজ পর্যায়ের পদার্থবিজ্ঞান বিষয়ের প্রার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি সহায়ক বই। বিসিএস ক্যাডার এবং NTRCA-এ বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে বইটি রচিত হয়েছে। প্রতিটি অধ্যায়ে গুরুত্বপূর্ণ টপিকের সহজ ও বিশ্লেষণধর্মী আলোচনা, প্রয়োজনীয় সূত্র, অধ্যায়ভিত্তিক MCQ, Test Yourself অনুশীলন এবং পূর্ববর্তী নিবন্ধন পরীক্ষার প্রশ্নের সমাধান সংযোজন করা হয়েছে। এছাড়াও বইটির শেষে বিসিএস ক্যাডার স্যারদের প্রণীত প্রায় ৫০০টি গুরুত্বপূর্ণ বিশেষ MCQ দেওয়া হয়েছে, যা পরীক্ষার শেষ মুহূর্তের প্রস্তুতিকে আরও কার্যকর করবে।",
+          desc: "NTRCA কলেজ পর্যায়ের পদার্থবিজ্ঞান বিষয়ের প্রার্থীদের জন্য একটি পূর্ণাঙ্গ প্রস্তুতি সহায়ক বই। বিসিএস ক্যাডার এবং NTRCA-এ বিষয়ভিত্তিক সফল স্যারদের তত্ত্বাবধানে বইটি রচিত হয়েছে।",
+          features: [
+            "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
+            "প্রতিটি অধ্যায়ে প্রয়োজনীয় সূত্রসমূহ সংযোজন",
+            "প্রতিটি অধ্যায়ের শেষে কমনোপযোগী MCQ সংযোজন",
+            'প্রতিটি অধ্যায়ের শেষে "Test Yourself" নামে ১০ নম্বরের কুইজ ও ব্যাখ্যাসহ সমাধান',
+            "পূর্ববর্তী নিবন্ধন পরীক্ষার প্রশ্নের সমাধান সংযোজন",
+            "বইটির শেষে বিসিএস ক্যাডার স্যারদের সমন্বয়ে প্রণীত অতি গুরুত্বপূর্ণ ৫০০টি বিশেষ MCQ",
+          ],
         },
         {
           id: 3,
-          sku: "BK103",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (রসায়ন) - কলেজ পর্যায়",
+          sku: "BB23",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (রসায়ন)",
           tag: "কলেজ পর্যায়",
           price: 490,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/chemistry.webp",
@@ -1980,15 +2174,15 @@
             "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
             "প্রসিদ্ধ স্কলারদের গ্রন্থ থেকে সংগৃহীত এক কথায় প্রশ্নোত্তর সংযোজন",
             "প্রতিটি অধ্যায়ের শেষে কমনোপযোগী MCQ সংযোজন",
-            "প্রতিটি অধ্যায়ের শেষে নিজেকে যাচাইয়ের জন্য \"Test Yourself\" নামে ১০ নম্বরের কুইজ এবং ব্যাখ্যাসহ সমাধান",
+            'প্রতিটি অধ্যায়ের শেষে নিজেকে যাচাইয়ের জন্য "Test Yourself" নামে ১০ নম্বরের কুইজ এবং ব্যাখ্যাসহ সমাধান',
             "বইটির শেষে বিসিএস ক্যাডার স্যারদের সমন্বয়ে প্রণীত অতি গুরুত্বপূর্ণ ৫০০ বিশেষ MCQ সংযোজন",
             "৪৯তম বিসিএস পরীক্ষার বিষয়ভিত্তিক (রসায়ন) প্রশ্ন সমাধান",
           ],
         },
         {
           id: 4,
-          sku: "BK104",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (জীববিজ্ঞান) - স্কুল পর্যায়",
+          sku: "BB13",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (জীববিজ্ঞান)",
           tag: "স্কুল পর্যায়",
           price: 370,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/biology.webp",
@@ -1997,14 +2191,14 @@
             "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
             "প্রসিদ্ধ স্কলারদের গ্রন্থ থেকে সংগৃহীত এক কথায় প্রশ্নোত্তর সংযোজন",
             "প্রতিটি অধ্যায়ের শেষে কমনোপযোগী MCQ সংযোজন",
-            "প্রতিটি অধ্যায়ের শেষে \"Test Yourself\" নামে ১০ নম্বরের কুইজ ও ব্যাখ্যাসহ সমাধান",
+            'প্রতিটি অধ্যায়ের শেষে "Test Yourself" নামে ১০ নম্বরের কুইজ ও ব্যাখ্যাসহ সমাধান',
             "বইয়ের শেষে বিসিএস ক্যাডার স্যারদের সমন্বয়ে প্রণীত অতি গুরুত্বপূর্ণ ৫০০টি বিশেষ MCQ সংযোজন",
           ],
         },
         {
           id: 5,
-          sku: "BK105",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (উদ্ভিদবিদ্যা) - কলেজ পর্যায়",
+          sku: "BB12",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (উদ্ভিদবিদ্যা)",
           tag: "কলেজ পর্যায়",
           price: 360,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/botany.webp",
@@ -2013,15 +2207,15 @@
             "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
             "প্রসিদ্ধ বিশ্ববিদ্যালয়ের গ্রন্থ থেকে সংগৃহীত এক কথায় প্রশ্নোত্তর সংযোজন",
             "প্রতিটি অধ্যায়ের শেষে কমনোপযোগী MCQ সংযোজন",
-            "প্রতিটি অধ্যায়ের শেষে \"Test Yourself\" নামে ১০ নম্বরের বিশেষ কুইজ এবং ব্যাখ্যাসহ সমাধান",
+            'প্রতিটি অধ্যায়ের শেষে "Test Yourself" নামে ১০ নম্বরের বিশেষ কুইজ এবং ব্যাখ্যাসহ সমাধান',
             "বইয়ের শেষে সবচেয়ে গুরুত্বপূর্ণ ৫০০টি বিশেষ MCQ সংযোজন",
             "৪৯তম বিসিএস পরীক্ষার বিষয়ভিত্তিক (উদ্ভিদবিদ্যা) প্রশ্ন সমাধান",
           ],
         },
         {
           id: 6,
-          sku: "BK106",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (কৃষিবিজ্ঞান) - কলেজ পর্যায়",
+          sku: "BB22",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (কৃষিবিজ্ঞান)",
           tag: "কলেজ পর্যায়",
           price: 480,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/agriculter.webp",
@@ -2029,15 +2223,15 @@
             "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
             "প্রসিদ্ধ স্কলারদের গ্রন্থ থেকে সংগৃহীত এক কথায় প্রশ্নোত্তর সংযোজন",
             "প্রতিটি অধ্যায়ের শেষে কমনোপযোগী MCQ সংযোজন",
-            "প্রতিটি অধ্যায়ের শেষে নিজেকে যাচাইয়ের জন্য \"Test Yourself\" নামে ১০ নম্বরের কুইজ এবং ব্যাখ্যাসহ সমাধান",
+            'প্রতিটি অধ্যায়ের শেষে নিজেকে যাচাইয়ের জন্য "Test Yourself" নামে ১০ নম্বরের কুইজ এবং ব্যাখ্যাসহ সমাধান',
             "বইটির শেষে বিসিএস ক্যাডার স্যারদের সমন্বয়ে প্রণীত অতি গুরুত্বপূর্ণ ৫০০ বিশেষ MCQ সংযোজন",
             "৪৯তম বিসিএস পরীক্ষার বিষয়ভিত্তিক (কৃষিবিজ্ঞান) প্রশ্ন সমাধান",
           ],
         },
         {
           id: 7,
-          sku: "BK107",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ভূগোল ও পরিবেশ বিজ্ঞান) - কলেজ পর্যায়",
+          sku: "BB06",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (ভূগোল ও পরিবেশ বিজ্ঞান)",
           tag: "কলেজ পর্যায়",
           price: 290,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/geography.webp",
@@ -2053,17 +2247,17 @@
         },
         {
           id: 8,
-          sku: "BK108",
-          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (তথ্য ও যোগাযোগ প্রযুক্তি) - স্কুল পর্যায়",
+          sku: "BB20",
+          name: "১৯তম শিক্ষক নিবন্ধন বিষয়ভিত্তিক (তথ্য ও যোগাযোগ প্রযুক্তি)",
           tag: "স্কুল পর্যায়",
           price: 330,
           img: "https://storage.biddabari.online/biddabari-bucket/uploads/all/boibari_asset/NTRCA_Subjective/Science/Ict.webp",
-          desc: "\"তথ্য ও যোগাযোগ প্রযুক্তি\" বইটি ১৯তম বিষয়ভিত্তিক শিক্ষক নিবন্ধন পরীক্ষার্থীদের জন্য বিসিএস ক্যাডার এবং NTRCA-এ বিষয়ভিত্তিক সফল ক্যাডারদের তত্ত্বাবধানে রচিত একটি সম্পূর্ণ বই।",
+          desc: '"তথ্য ও যোগাযোগ প্রযুক্তি" বইটি ১৯তম বিষয়ভিত্তিক শিক্ষক নিবন্ধন পরীক্ষার্থীদের জন্য বিসিএস ক্যাডার এবং NTRCA-এ বিষয়ভিত্তিক সফল ক্যাডারদের তত্ত্বাবধানে রচিত একটি সম্পূর্ণ বই।',
           features: [
             "অধ্যায়ভিত্তিক গুরুত্বপূর্ণ ও বিশ্লেষণধর্মী আলোচনা",
             "প্রসিদ্ধ লেখকদের গ্রন্থ থেকে সংগৃহীত এক কথায় প্রশ্নোত্তর সংযোজন",
             "প্রতিটি অধ্যায়ের শেষে কমনযোগ্য MCQ সংযোজন",
-            "প্রতিটি অধ্যায়ের শেষে \"Test Yourself\" নামে ১০ নম্বরের কুইজ ও ব্যাখ্যাসহ সমাধান",
+            'প্রতিটি অধ্যায়ের শেষে "Test Yourself" নামে ১০ নম্বরের কুইজ ও ব্যাখ্যাসহ সমাধান',
             "বইটির শেষে বিসিএস ক্যাডার স্যারদের সমন্বয়ে প্রণীত অতি গুরুত্বপূর্ণ ১০০০টি বিশেষ MCQ",
             "৪৯তম বিসিএস পরীক্ষার বিষয়ভিত্তিক (তথ্য ও যোগাযোগ প্রযুক্তি) প্রশ্ন সমাধান",
           ],
@@ -2075,14 +2269,46 @@
 
       /* ══ FEATURES — freely edit ══ */
       const FEATURES = [
-        { icon: "🎯", title: "আপডেটেড সিলেবাস অনুযায়ী", sub: "সর্বশেষ NTRCA সিলেবাস মেনে সাজানো প্রশ্নোত্তর" },
-        { icon: "✍️", title: "সৃজনশীল ও রচনামূলক সমাধান", sub: "প্রতিটি Subjective প্রশ্নের বিস্তারিত ধাপে ধাপে উত্তর" },
-        { icon: "🧪", title: "বিষয়ভিত্তিক আলাদা বই", sub: "বিজ্ঞান বিভাগের প্রতিটি বিষয়ের জন্য পৃথক বই" },
-        { icon: "📝", title: "মডেল টেস্ট অন্তর্ভুক্ত", sub: "নিজের প্রস্তুতি যাচাইয়ের জন্য অনুশীলনী ও মডেল টেস্ট" },
-        { icon: "👩‍🏫", title: "অভিজ্ঞ শিক্ষকদের রচনা", sub: "সহজবোধ্য ভাষায় লেখা, প্রথমবার পরীক্ষার্থীদের জন্য উপযোগী" },
-        { icon: "⏱️", title: "দ্রুত রিভিশন উপযোগী", sub: "সীমিত সময়ে কার্যকর রিভিশনের জন্য সংক্ষিপ্ত কাঠামো" },
-        { icon: "📦", title: "মানসম্মত বাঁধাই", sub: "দীর্ঘদিন ব্যবহারের উপযোগী টেকসই বাইন্ডিং" },
-        { icon: "🚚", title: "সারা বাংলাদেশে ডেলিভারি", sub: "Cash on Delivery সুবিধায় দ্রুত পৌঁছে যাবে আপনার ঠিকানায়" },
+        {
+          icon: "🎯",
+          title: "আপডেটেড সিলেবাস অনুযায়ী",
+          sub: "সর্বশেষ NTRCA সিলেবাস মেনে সাজানো প্রশ্নোত্তর",
+        },
+        {
+          icon: "✍️",
+          title: "সৃজনশীল ও রচনামূলক সমাধান",
+          sub: "প্রতিটি Subjective প্রশ্নের বিস্তারিত ধাপে ধাপে উত্তর",
+        },
+        {
+          icon: "🧪",
+          title: "বিষয়ভিত্তিক আলাদা বই",
+          sub: "বিজ্ঞান বিভাগের প্রতিটি বিষয়ের জন্য পৃথক বই",
+        },
+        {
+          icon: "📝",
+          title: "মডেল টেস্ট অন্তর্ভুক্ত",
+          sub: "নিজের প্রস্তুতি যাচাইয়ের জন্য অনুশীলনী ও মডেল টেস্ট",
+        },
+        {
+          icon: "👩‍🏫",
+          title: "অভিজ্ঞ শিক্ষকদের রচনা",
+          sub: "সহজবোধ্য ভাষায় লেখা, প্রথমবার পরীক্ষার্থীদের জন্য উপযোগী",
+        },
+        {
+          icon: "⏱️",
+          title: "দ্রুত রিভিশন উপযোগী",
+          sub: "সীমিত সময়ে কার্যকর রিভিশনের জন্য সংক্ষিপ্ত কাঠামো",
+        },
+        {
+          icon: "📦",
+          title: "মানসম্মত বাঁধাই",
+          sub: "দীর্ঘদিন ব্যবহারের উপযোগী টেকসই বাইন্ডিং",
+        },
+        {
+          icon: "🚚",
+          title: "সারা বাংলাদেশে ডেলিভারি",
+          sub: "Cash on Delivery সুবিধায় দ্রুত পৌঁছে যাবে আপনার ঠিকানায়",
+        },
       ];
 
       let SELECTED = { 1: { qty: 1 } }; // গণিত (id:1) ডিফল্ট সিলেক্টেড
@@ -2215,7 +2441,8 @@
         const chot = document.getElementById("chot-" + id);
         if (cb) cb.checked = selected;
         if (selected) {
-          const existingQty = parseInt(document.getElementById("ciq-" + id)?.value) || 1;
+          const existingQty =
+            parseInt(document.getElementById("ciq-" + id)?.value) || 1;
           SELECTED[id] = { qty: existingQty };
           ci?.classList.add("in-cart");
           card?.classList.add("selected");
@@ -2252,7 +2479,8 @@
       }
       function cardRowClick(e, id) {
         if (e.target.closest(".co-cart-qw")) return;
-        if (e.target.tagName === "INPUT" && e.target.type === "checkbox") return;
+        if (e.target.tagName === "INPUT" && e.target.type === "checkbox")
+          return;
         setSelected(id, !SELECTED[id]);
       }
       function chgQty(id, d) {
@@ -2267,17 +2495,27 @@
         const v = Math.max(1, (parseInt(el.value) || 1) + d);
         el.value = v;
         if (SELECTED[id]) SELECTED[id].qty = v;
-        document.getElementById("pqv-" + id) && (document.getElementById("pqv-" + id).textContent = v);
+        document.getElementById("pqv-" + id) &&
+          (document.getElementById("pqv-" + id).textContent = v);
         const p = getProduct(id);
         document.getElementById("cit-" + id).textContent = "৳" + p.price * v;
         renderSummary();
       }
 
+      /* ══ REMOVE FROM ORDER SUMMARY (order-summary table remove button) ══ */
+      function removeFromSummary(id) {
+        setSelected(id, false);
+      }
+
       function setShip(cost, mode) {
         shipCost = cost;
         shipMode = mode;
-        document.getElementById("sl-i").classList.toggle("active", mode === "in");
-        document.getElementById("sl-o").classList.toggle("active", mode === "out");
+        document
+          .getElementById("sl-i")
+          .classList.toggle("active", mode === "in");
+        document
+          .getElementById("sl-o")
+          .classList.toggle("active", mode === "out");
         renderSummary();
       }
 
@@ -2299,16 +2537,20 @@
           const thumb = p.img
             ? `<img class="oi-img" src="${p.img}" onerror="this.style.opacity=.3"/>`
             : `<div class="oi-img img-placeholder" style="font-size:8px">বই</div>`;
-          rows += `<tr><td><div class="oi-wrap">${thumb}<div><div class="oi-nm">${p.name}</div><div class="oi-tag">🏷️ ${p.tag}</div><div class="oi-qty">× ${qty}</div></div></div></td><td>৳${fmt(ln)}</td></tr>`;
-          document.getElementById("cit-" + id).textContent = "৳" + ln.toFixed(0);
+          rows += `<tr><td><div class="oi-wrap"><div class="oi-thumb-wrap"><button type="button" class="oi-remove-btn" onclick="removeFromSummary(${id})" aria-label="সরান" title="সরান">✕</button>${thumb}</div><div><div class="oi-nm">${p.name}</div><div class="oi-tag">🏷️ ${p.tag}</div><div class="oi-qty">× ${qty}</div></div></div></td><td>৳${fmt(ln)}</td></tr>`;
+          document.getElementById("cit-" + id).textContent =
+            "৳" + ln.toFixed(0);
         });
         if (!ids.length)
-          rows = '<tr><td colspan="2" style="text-align:center;padding:20px;color:#94a3b8;font-size:14px">বই সিলেক্ট করুন</td></tr>';
+          rows =
+            '<tr><td colspan="2" style="text-align:center;padding:20px;color:#94a3b8;font-size:14px">বই সিলেক্ট করুন</td></tr>';
         tb.innerHTML = rows;
         const tot = sub + shipCost;
         document.getElementById("st").textContent = fmt(sub);
         document.getElementById("dc").innerHTML =
-          shipMode === "in" ? `<span class="saf">৳${fmt(shipCost)}</span>` : `<span class="sap">৳${fmt(shipCost)}</span>`;
+          shipMode === "in"
+            ? `<span class="saf">৳${fmt(shipCost)}</span>`
+            : `<span class="sap">৳${fmt(shipCost)}</span>`;
         document.getElementById("dl").innerHTML =
           shipMode === "in"
             ? 'Delivery <span class="dl-area">(ঢাকার ভিতরে)</span>'
@@ -2323,13 +2565,16 @@
 
       /* ══ ORDER CONFIRMATION MODAL LOGIC ══ */
       function showOrderConfirmation(order) {
-        document.getElementById("oc-order-number").textContent = "#" + order.number;
-        document.getElementById("oc-order-date").textContent = order.date.toLocaleDateString("en-US", {
-          year: "numeric",
-          month: "long",
-          day: "numeric",
-        });
-        document.getElementById("oc-order-total").textContent = "৳" + fmt(order.total);
+        document.getElementById("oc-order-number").textContent =
+          "#" + order.number;
+        document.getElementById("oc-order-date").textContent =
+          order.date.toLocaleDateString("en-US", {
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+          });
+        document.getElementById("oc-order-total").textContent =
+          "৳" + fmt(order.total);
         document.getElementById("oc-order-rows").innerHTML = order.items
           .map(
             (it) => `
@@ -2339,22 +2584,31 @@
           </tr>`,
           )
           .join("");
-        document.getElementById("oc-subtotal").textContent = "৳" + fmt(order.subtotal);
-        document.getElementById("oc-shipping").textContent = "৳" + fmt(order.shipping);
-        document.getElementById("oc-shipping-area").textContent = "via " + order.shippingLabel;
-        document.getElementById("oc-total").textContent = "৳" + fmt(order.total);
-        document.getElementById("oc-billing").innerHTML = `${order.name}<br>${order.address}<br>${order.area}`;
+        document.getElementById("oc-subtotal").textContent =
+          "৳" + fmt(order.subtotal);
+        document.getElementById("oc-shipping").textContent =
+          "৳" + fmt(order.shipping);
+        document.getElementById("oc-shipping-area").textContent =
+          "via " + order.shippingLabel;
+        document.getElementById("oc-total").textContent =
+          "৳" + fmt(order.total);
+        document.getElementById("oc-billing").innerHTML =
+          `${order.name}<br>${order.address}<br>${order.area}`;
         document.getElementById("oc-phone").textContent = order.phone;
         document.getElementById("order-confirm-overlay").classList.add("open");
         document.body.style.overflow = "hidden";
       }
       function closeOrderConfirmation() {
-        document.getElementById("order-confirm-overlay").classList.remove("open");
+        document
+          .getElementById("order-confirm-overlay")
+          .classList.remove("open");
         document.body.style.overflow = "";
       }
-      document.getElementById("order-confirm-overlay").addEventListener("click", (e) => {
-        if (e.target.id === "order-confirm-overlay") closeOrderConfirmation();
-      });
+      document
+        .getElementById("order-confirm-overlay")
+        .addEventListener("click", (e) => {
+          if (e.target.id === "order-confirm-overlay") closeOrderConfirmation();
+        });
 
       function placeOrder() {
         let ok = true;
@@ -2381,7 +2635,9 @@
           }
         });
         if (!ok) {
-          document.querySelector("#fn").scrollIntoView({ behavior: "smooth", block: "center" });
+          document
+            .querySelector("#fn")
+            .scrollIntoView({ behavior: "smooth", block: "center" });
           return;
         }
         if (!Object.keys(SELECTED).length) {
@@ -2415,7 +2671,10 @@
         btn.disabled = true;
         btn.style.animation = "none";
         setTimeout(() => {
-          btn.innerHTML = '📚 অর্ডার করুন &nbsp;৳<span id="bt">' + fmt(orderData.total) + "</span>";
+          btn.innerHTML =
+            '📚 অর্ডার করুন &nbsp;৳<span id="bt">' +
+            fmt(orderData.total) +
+            "</span>";
           btn.disabled = false;
           btn.style.animation = "";
           showOrderConfirmation(orderData);
@@ -2425,10 +2684,13 @@
       ["fn", "ph", "ad"].forEach((id, i) => {
         document.getElementById(id)?.addEventListener("input", function () {
           const val = this.value.trim();
-          const isValid = id === "ph" ? /^01[3-9]\d{8}$/.test(val) : val.length > 0;
+          const isValid =
+            id === "ph" ? /^01[3-9]\d{8}$/.test(val) : val.length > 0;
           if (isValid) {
             this.classList.remove("err");
-            document.getElementById(["fe", "pe", "ae"][i])?.classList.remove("show");
+            document
+              .getElementById(["fe", "pe", "ae"][i])
+              ?.classList.remove("show");
           }
         });
       });
@@ -2460,10 +2722,11 @@
         const cover = p.img
           ? `<img src="${p.img}" alt="${p.name}" class="item-thumb-btn" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;margin-bottom:14px" onclick="openLightbox('${p.img}', '${p.name.replace(/'/g, "\\'")}')" />`
           : "";
-        const featList = p.features && p.features.length
-          ? `<div class="book-detail-feat-title">বইটির বৈশিষ্ট্য</div>
+        const featList =
+          p.features && p.features.length
+            ? `<div class="book-detail-feat-title">বইটির বৈশিষ্ট্য</div>
              <ul class="book-detail-feat-list">${p.features.map((f) => `<li>${f}</li>`).join("")}</ul>`
-          : "";
+            : "";
         document.getElementById("bookDetailContent").innerHTML = `
           ${cover}
           <h3>${p.name}</h3>
@@ -2503,7 +2766,10 @@
           } catch (e) {}
           var now = Date.now();
           if (v && +v > now) return +v;
-          var end = now + (Math.floor(Math.random() * 3) + 1) * 3600000 + Math.random() * 1800000;
+          var end =
+            now +
+            (Math.floor(Math.random() * 3) + 1) * 3600000 +
+            Math.random() * 1800000;
           try {
             localStorage.setItem(K, end);
           } catch (e) {}
